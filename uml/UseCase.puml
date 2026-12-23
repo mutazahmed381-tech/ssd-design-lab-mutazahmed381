@@ -1,0 +1,12 @@
+@startuml
+left to right direction
+actor Student
+
+rectangle "Course Registration System" {
+  usecase "Register Course" as RegisterCourse
+  usecase "Check Prerequisite" as CheckPrerequisite
+}
+
+Student --> RegisterCourse
+RegisterCourse ..> CheckPrerequisite : <<include>>
+@enduml

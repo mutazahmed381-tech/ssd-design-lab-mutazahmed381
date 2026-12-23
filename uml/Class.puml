@@ -1,0 +1,12 @@
+@startuml
+class Student {
+  +registerFor(course: Course): Boolean
+}
+
+class Course {
+  +title: String
+  +checkPrerequisites(): Boolean
+}
+
+Student "1..*" -- "1..*" Course : registers
+@enduml
